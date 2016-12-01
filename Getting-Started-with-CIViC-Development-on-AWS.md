@@ -22,6 +22,9 @@ Developers interested in contributing to the CIViC codebase will need to set up 
    ---|---|---|---
    SSH|TCP|22|0.0.0.0/0
    Custom TCP Rule|TCP|3000-3001|0.0.0.0/0
+   Custom TCP Rule|TCP|35729|0.0.0.0/0
+
+  *NOTE: This security configuration has been pre-selected for you as `civic-dev`*
 6. Select the civic_aws_all SSH key.
 7. Launch instance
 
