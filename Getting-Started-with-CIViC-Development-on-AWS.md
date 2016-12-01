@@ -3,11 +3,13 @@ Developers interested in contributing to the CIViC codebase will need to set up 
 ##Set up development environment
 ###Boot up and connect to an AWS instance
 ####Creating a new AWS instance from the CIViC AMI
-1. Log into the AWS [EC2 management console](https://us-west-2.console.aws.amazon.com/ec2/v2/home?region=us-west-2)
-2. Navigate to the us-west-2 (Oregon) subdomain
-3. Search for the civic_dev_v2 AMI (put AMI # here once finalized)
-4. Right-click on the civic_dev_v2 AMI and select `Launch`
-5. The recommended configuration follows, with unmentioned attributes left at defaults:  
+1. Log into the [shared AWS account](https://workshops.signin.aws.amazon.com/console)
+  * User: civic.dev
+2. Go to the AWS [EC2 management console](https://us-west-2.console.aws.amazon.com/ec2/v2/home?region=us-west-2)
+3. Ensure you are on the us-west-2 (Oregon) subdomain
+4. [Search](https://us-west-2.console.aws.amazon.com/ec2/v2/home?region=us-west-2#Images:sort=name) for the civic_dev_v2 AMI (`ami-1715bb77`)
+5. Right-click on the civic_dev_v2 AMI and select `Launch`
+6. The recommended configuration follows, with unmentioned attributes left at defaults:  
 
    **Configuration**
 
@@ -20,7 +22,7 @@ Developers interested in contributing to the CIViC codebase will need to set up 
    ---|---|---|---
    SSH|TCP|22|0.0.0.0/0
    Custom TCP Rule|TCP|3000-3001|0.0.0.0/0
-6. Create or select an existing SSH key. See the [Amazon documentation](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-key-pairs.html) for more information on this subject
+6. Select the civic_aws_all SSH key.
 7. Launch instance
 
 ####Log into your AWS EC2 instance
