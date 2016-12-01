@@ -90,7 +90,7 @@ gulp serve
 
 7. Test that the client is accessible over the web, by opening a web browser and navigating to `http://INSTANCE_PUBLIC_IP:3001`
 
-8. Detach from `screen` by pressing `ctrl-a`, `ctrl-d`
+8. Detach from the `byobu` session by pressing `ctrl-a`, `ctrl-d`
 
 ###Contributing code
 ####Configuring git and GitHub forks
