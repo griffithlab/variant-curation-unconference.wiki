@@ -24,7 +24,7 @@ Developers interested in contributing to the CIViC codebase will need to set up 
    Custom TCP Rule|TCP|3000-3001|0.0.0.0/0
    Custom TCP Rule|TCP|35729|0.0.0.0/0
 
-  *NOTE: This security configuration has been pre-selected for you as `civic-dev`*
+  **NOTE: This security configuration has been pre-configured for you as `civic-dev`**
 6. Select the civic_aws_all SSH key.
 7. Launch instance
 
@@ -51,9 +51,9 @@ ssh -i /path/to/private_key.pem ubuntu@PUBLIC_IP
 ```
 
 ###Launching services
-1. From your [ssh session](#log-into-your-aws-ec2-instance), launch `screen` (more [about screen](https://www.gnu.org/software/screen/manual/screen.html)):  
+1. From your [ssh session](#log-into-your-aws-ec2-instance), launch `byobu` (more [about byobu](http://byobu.co/)):  
    ```
-screen -S civic-server
+byobu new -s civic-server
 ```
 
 2. Change to the `civic-server` directory, update the server, and launch it
@@ -70,9 +70,9 @@ rails s -b 0.0.0.0
 [TIMESTAMP] INFO  WEBrick::HTTPServer#start: pid=2701 port=3000
 ```
 
-4. Detach from `screen` by pressing `ctrl-a`, `ctrl-d`, and start a new `screen` for the client:
+4. Detach from the current `byobu` session by pressing `ctrl-a`, `ctrl-d`, and start a new `byobu` session for the client:
    ```
-screen -S civic-client
+byobu new -s civic-client
 ```
 
 5. Change to the `civic-client` directory, update the client, and launch it
