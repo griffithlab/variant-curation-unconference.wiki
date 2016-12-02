@@ -94,7 +94,7 @@ gulp serve
 
 ###Contributing code
 ####Configuring git and GitHub forks
-1. Fork the civic-server (https://github.com/genome/civic-server) and civic-client (https://github.com/genome/civic-server) GitHub repositories (see [how to fork a GitHub repository](https://help.github.com/articles/fork-a-repo/))
+1. Fork the civic-server (https://github.com/genome/civic-server) and civic-client (https://github.com/genome/civic-client) GitHub repositories (see [how to fork a GitHub repository](https://help.github.com/articles/fork-a-repo/))
 2. In your [ssh session](#log-into-your-aws-ec2-instance), configure git to use your credentials:
 
    ```
