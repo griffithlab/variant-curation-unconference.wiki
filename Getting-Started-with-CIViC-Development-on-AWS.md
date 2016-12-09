@@ -101,7 +101,13 @@ gulp serve
 git config --global user.name "Your Name"
 git config --global user.email your.email@host.domain
 ```
-3. Add your forks as remotes using your GitHub username
+
+After completing these steps, all that remains is linking to these forks as _remotes_ from your local git repository on your instance. This can be done via **https** (recommended) or **ssh**.
+
+####Configuring git remotes for GitHub over https (recommended)
+_For users **WITH** 2-factor authentication enabled that are **NOT** sharing login credentials for their AWS instance, consider [using SSH](#configuring-git-remotes-for-github-over-ssh-advanced-users) instead._
+
+1. Add your forks as remotes using your GitHub username
    ```
 cd civic-server
 git remote add FORK_NAME https://github.com/YOUR_USERNAME/civic-server.git
@@ -109,7 +115,23 @@ cd ../civic-client
 git remote add FORK_NAME https://github.com/YOUR_USERNAME/civic-client.git
 ```
 
-4. (optional) [Add SSH keys to your GitHub account](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/#platform-linux). **DO NOT DO THIS** if you are using a shared compute environment.
+2. Create a personal access token (only if using GitHub [2-factor authentication](https://help.github.com/articles/securing-your-account-with-two-factor-authentication-2fa/))
+
+  For instructions on creating a personal access token, go [here](https://help.github.com/articles/creating-an-access-token-for-command-line-use/#creating-a-token). Be sure to grant repo permissions for the token. Use this token as a password when accessing the remote repository using git on the command line.
+
+####Configuring git remotes for GitHub over ssh (advanced users)
+
+_**WARNING**: If you are sharing your login credentials to your AWS instance, **DO NOT USE THIS METHOD**_
+
+1. Add your forks as remotes using your GitHub username
+   ```
+cd civic-server
+git remote add FORK_NAME git@github.com:YOUR_USERNAME/civic-server.git
+cd ../civic-client
+git remote add FORK_NAME git@github.com:YOUR_USERNAME/civic-client.git
+```
+
+2. Add SSH keys from your AWS instance to your GitHub account using the [GitHub instructions](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/#platform-linux).
 
 ####Making changes
 Changes to the codebases for the server (in the `civic-server` directory) and the client (in the `civic-client` directory) are reflected live on `http://INSTANCE_PUBLIC_IP:3001`. Before you begin making changes, you should create a new branch in the corresponding directory:
