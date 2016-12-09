@@ -4,7 +4,7 @@ Developers interested in contributing to the CIViC codebase will need to set up 
 ###Boot up and connect to an AWS instance
 ####Creating a new AWS instance from the CIViC AMI
 1. Log into the [shared AWS account](https://workshops.signin.aws.amazon.com/console)
-  * User and pass: _Ask_ [**@obigriffith**](https://github.com/obigriffith) _or meeting leader for credentials_
+  * User and password: _Ask_ [**@obigriffith**](https://github.com/obigriffith) _or meeting leader for credentials_
 2. Go to the AWS [EC2 management console](https://us-west-2.console.aws.amazon.com/ec2/v2/home?region=us-west-2)
 3. Ensure you are on the us-west-2 (Oregon) subdomain
 4. [Search](https://us-west-2.console.aws.amazon.com/ec2/v2/home?region=us-west-2#Images:sort=name) for the civic_dev_v2 AMI (`ami-1715bb77`)
